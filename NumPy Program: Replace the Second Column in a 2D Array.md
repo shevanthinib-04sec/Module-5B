@@ -11,8 +11,23 @@ To write a **NumPy** program that deletes the second column from a given 2D arra
 5. **Display Result**: Print the updated array with the replaced column.
 
 ## 🧾 Program
+import numpy as np
 
-Add code here
+r = int(input())
+c = int(input())
+
+a = np.array(list(map(int, input().split()))).reshape(r, c)
+b = np.array(list(map(int, input().split())))
+
+a = np.delete(a, 1, axis=1)
+a = np.insert(a, 1, b, axis=1)
+
+print(a)
+## Output
+
+<img width="2172" height="724" alt="image" src="https://github.com/user-attachments/assets/840964e1-6e7c-48a4-8824-60895b83bfd5" />
+## Result
+Thus, the NumPy program to replace the second column of a 2D array using np.delete() and np.insert() was successfully implemented.
 
 ## Output
 
